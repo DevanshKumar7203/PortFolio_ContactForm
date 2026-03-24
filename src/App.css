@@ -1,0 +1,75 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+.mybg {
+  background: linear-gradient(to left, rgb(0, 0, 0, .4), rgb(0, 0, 0, .4)), url("https://gael7.github.io/assets/images/background1.jpg");
+  background-size: 100% auto;
+  background-attachment: fixed;
+  height: 100vh;
+}
+.mybtn{
+    background: rgb(0, 173, 181) !important;
+    color: white;
+    padding: 14px 12px;
+    width: 100%;
+    border: none;
+}
+.contact-form{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-block: 20px;
+}
+
+
+.contact-form form {
+  box-shadow: 0 5px 10px rgba(0, 172, 181, 0.658);
+  /* border: 2px solid rgb(0, 173, 181); */
+  padding: 30px 50px;
+  width: 26%;
+}
+
+h2{
+  text-align: center;
+  color: white;
+}
+
+.contactLogo{
+  width: 100%;
+}
+.formgroup{
+  margin-block: 20px;
+}
+
+.formgroup label{
+  display: block;
+  margin-bottom: 5px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.formgroup input, textarea{
+  width: 100%;
+  padding: 10px 8px;
+  border: none;
+  border-bottom: 1px solid rgb(0, 173, 181);
+  resize: none;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(53, 51, 51);
+}
+
+input::placeholder, textarea::placeholder{
+  color: rgb(223, 221, 221);
+}
+
+a{
+  text-decoration: none;
+  position: absolute;
+  padding: 30px;
+  padding-left: 40px;
+}
+
+a h1{
+  color: rgb(0, 173, 181);
+}
